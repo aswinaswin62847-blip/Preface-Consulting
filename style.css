@@ -51,7 +51,7 @@
 .feature-card p{font-size:clamp(9px,.84vw,12px);line-height:1.55;margin-top:clamp(7px,.7vw,10px)}
 .engage-grid{gap:clamp(24px,3.8vw,55px)}
 .workspace-visual{border-radius:clamp(10px,1vw,14px);padding:clamp(10px,1.2vw,17px)}
-.workspace-photo{display:block;width:100%;height:clamp(140px,18.5vw,266px);object-fit:cover;border-radius:7px 7px 0 0}
+.workspace-photo{display:block;width:100%;height: 380px;object-fit:cover;border-radius:7px 7px 0 0}
 .workspace-caption{font-size:clamp(9px,.78vw,11px);margin:clamp(9px,1vw,14px) 0}
 .workspace-caption span{font-size:clamp(8px,.72vw,10px)}
 .workspace-tags{gap:clamp(5px,.55vw,8px)}
@@ -161,3 +161,5 @@
 
 body :is(.main-nav,.nav-cta,.btn,.eyebrow,.hero-copy p,.form-kicker,.section-kicker,.form-heading p,.form-card label,.form-card input,.form-card select,.input-icon span,.privacy-note,.form-feedback,.section-intro p,.feature-card h3,.card-subtitle,.feature-card p,.workspace-caption,.workspace-caption span,.workspace-tags span,.workspace-score,.workspace-score small,.engage-copy>p,.mini-grid strong,.mini-grid span,.phase-label,.industry-heading a,.industry-card strong,.industry-card small,.faq-question,.faq-answer p,.bottom-cta p,.footer-main,.copyright){font-size:14px}
 .screen-top{font-size:14px}
+h2,.form-heading h2,.section-intro h2,.engage-copy h2,.industry-heading h2,.faq-heading h2,.bottom-cta h2{font-size:44px}
+@media(min-width:701px){body .feature-card h3,body .phase-grid h3{font-size:18px}}
